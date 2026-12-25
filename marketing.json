@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-25T10:35:33.132Z",
+  "generatedAt": "2026-12-25T10:48:33.963Z",
   "developer": {
     "name": "Nitesh Kumar",
     "instagram": "@nitesh.dev01",
@@ -40,13 +40,15 @@
         "Android"
       ],
       "websiteUrl": null,
-      "privacyPolicyUrl": null,
+      "privacyPolicyUrl": "https://sites.google.com/view/spincash1",
       "version": null,
       "releaseDate": null,
-      "lastUpdated": null,
+      "lastUpdated": "2026-12-09",
       "portfolioUpdatedAt": "2026-12-11T10:50:41.540Z",
-      "releaseNotes": [],
-      "whatsNew": null,
+      "releaseNotes": [
+        "Welcome to the latest version of SpinCash!\nWe’re glad you’re here.\nDrop in whenever you like and give the wheel a spin.\nThere’s a fresh round every 3 hours.\nHappy spinning!"
+      ],
+      "whatsNew": "Welcome to the latest version of SpinCash!\nWe’re glad you’re here.\nDrop in whenever you like and give the wheel a spin.\nThere’s a fresh round every 3 hours.\nHappy spinning!",
       "transparentLogoUrl": null,
       "featureGraphicUrl": null,
       "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash/icon.png",
@@ -161,9 +163,9 @@
       "marketingEligible": true,
       "playVerification": {
         "available": true,
-        "verifiedAt": "2026-12-25T10:35:28.805Z",
-        "packageName": "com.spincash.play.app",
         "url": "https://play.google.com/store/apps/details?id=com.spincash.play.app",
+        "packageName": "com.spincash.play.app",
+        "verifiedAt": "2026-12-25T10:48:30.848Z",
         "region": "IN"
       },
       "callToAction": "View on Google Play",
@@ -201,10 +203,10 @@
         "Android"
       ],
       "websiteUrl": null,
-      "privacyPolicyUrl": null,
+      "privacyPolicyUrl": "https://sites.google.com/view/spincash-pro/home",
       "version": null,
       "releaseDate": null,
-      "lastUpdated": null,
+      "lastUpdated": "2026-12-10",
       "portfolioUpdatedAt": "2026-12-11T10:51:05.848Z",
       "releaseNotes": [],
       "whatsNew": null,
@@ -322,9 +324,9 @@
       "marketingEligible": true,
       "playVerification": {
         "available": true,
-        "verifiedAt": "2026-12-25T10:35:29.507Z",
-        "packageName": "com.spincash.pro",
         "url": "https://play.google.com/store/apps/details?id=com.spincash.pro",
+        "packageName": "com.spincash.pro",
+        "verifiedAt": "2026-12-25T10:48:31.215Z",
         "region": "IN"
       },
       "callToAction": "View on Google Play",
@@ -364,13 +366,15 @@
         "Android"
       ],
       "websiteUrl": null,
-      "privacyPolicyUrl": null,
+      "privacyPolicyUrl": "https://sites.google.com/view/privacy-rollcash",
       "version": null,
       "releaseDate": null,
-      "lastUpdated": null,
+      "lastUpdated": "2026-10-30",
       "portfolioUpdatedAt": "2026-12-11T10:51:27.852Z",
-      "releaseNotes": [],
-      "whatsNew": null,
+      "releaseNotes": [
+        "- Fixed an issue with Rewarded Ads serving.\n- Improved ad transparency for better policy compliance.\n- Enhanced dice roll experience.\n- Minor bug fixes and stability improvements."
+      ],
+      "whatsNew": "- Fixed an issue with Rewarded Ads serving.\n- Improved ad transparency for better policy compliance.\n- Enhanced dice roll experience.\n- Minor bug fixes and stability improvements.",
       "transparentLogoUrl": null,
       "featureGraphicUrl": null,
       "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/icon.png",
@@ -510,9 +514,9 @@
       "marketingEligible": true,
       "playVerification": {
         "available": true,
-        "verifiedAt": "2026-12-25T10:35:29.991Z",
-        "packageName": "com.rollcash.app",
         "url": "https://play.google.com/store/apps/details?id=com.rollcash.app",
+        "packageName": "com.rollcash.app",
+        "verifiedAt": "2026-12-25T10:48:31.571Z",
         "region": "IN"
       },
       "callToAction": "View on Google Play",
@@ -554,13 +558,15 @@
         "Android"
       ],
       "websiteUrl": null,
-      "privacyPolicyUrl": null,
+      "privacyPolicyUrl": "https://sites.google.com/view/privacy-policy-scratchcash",
       "version": null,
       "releaseDate": null,
-      "lastUpdated": null,
+      "lastUpdated": "2026-12-10",
       "portfolioUpdatedAt": "2026-12-11T10:51:45.488Z",
-      "releaseNotes": [],
-      "whatsNew": null,
+      "releaseNotes": [
+        "🎉 Welcome to ScratchCash – Scratch & Earn!\n\n• Scratch up to 20 cards every day\n• Reveal exciting coin rewards\n• Track your scratch history\n• Manage your coins in Wallet\n• Secure Google Sign-In\n• Clean and simple user experience\n• Performance and stability improvements\n\nStart scratching and enjoy your rewards! 🎁🪙"
+      ],
+      "whatsNew": "🎉 Welcome to ScratchCash – Scratch & Earn!\n\n• Scratch up to 20 cards every day\n• Reveal exciting coin rewards\n• Track your scratch history\n• Manage your coins in Wallet\n• Secure Google Sign-In\n• Clean and simple user experience\n• Performance and stability improvements\n\nStart scratching and enjoy your rewards! 🎁🪙",
       "transparentLogoUrl": null,
       "featureGraphicUrl": null,
       "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/scratchcash/icon.png",
@@ -748,9 +754,9 @@
       "marketingEligible": true,
       "playVerification": {
         "available": true,
-        "verifiedAt": "2026-12-25T10:35:30.568Z",
-        "packageName": "com.scratchcash.app",
         "url": "https://play.google.com/store/apps/details?id=com.scratchcash.app",
+        "packageName": "com.scratchcash.app",
+        "verifiedAt": "2026-12-25T10:48:32.175Z",
         "region": "IN"
       },
       "callToAction": "View on Google Play",
@@ -789,13 +795,15 @@
         "Android"
       ],
       "websiteUrl": null,
-      "privacyPolicyUrl": null,
+      "privacyPolicyUrl": "https://sites.google.com/view/privacy-policy-tapcash/home",
       "version": null,
       "releaseDate": null,
-      "lastUpdated": null,
+      "lastUpdated": "2026-12-22",
       "portfolioUpdatedAt": "2026-12-11T10:52:02.388Z",
-      "releaseNotes": [],
-      "whatsNew": null,
+      "releaseNotes": [
+        "🎉 Welcome to the official launch of TapCash!\n\nWhat's new in this version:\n• 🪙 3D Coin Tapping: Tap & collect coins with smooth haptic feedback.\n• 🎡 Lucky Spin: Spin the daily wheel for surprise bonus rewards.\n• 🔥 Daily Streaks: Maintain your streak to unlock milestone crates.\n• 🎁 Easy Redemptions: Redeem points smoothly for exciting rewards.\n• ⚡ Performance optimizations and bug fixes for a faster experience.\n\nTap. Earn. Repeat!"
+      ],
+      "whatsNew": "🎉 Welcome to the official launch of TapCash!\n\nWhat's new in this version:\n• 🪙 3D Coin Tapping: Tap & collect coins with smooth haptic feedback.\n• 🎡 Lucky Spin: Spin the daily wheel for surprise bonus rewards.\n• 🔥 Daily Streaks: Maintain your streak to unlock milestone crates.\n• 🎁 Easy Redemptions: Redeem points smoothly for exciting rewards.\n• ⚡ Performance optimizations and bug fixes for a faster experience.\n\nTap. Earn. Repeat!",
       "transparentLogoUrl": null,
       "featureGraphicUrl": null,
       "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/icon.png",
@@ -934,9 +942,9 @@
       "marketingEligible": true,
       "playVerification": {
         "available": true,
-        "verifiedAt": "2026-12-25T10:35:31.111Z",
-        "packageName": "com.tapcash.rewards",
         "url": "https://play.google.com/store/apps/details?id=com.tapcash.rewards",
+        "packageName": "com.tapcash.rewards",
+        "verifiedAt": "2026-12-25T10:48:32.505Z",
         "region": "IN"
       },
       "callToAction": "View on Google Play",
@@ -980,13 +988,15 @@
         "Android"
       ],
       "websiteUrl": "https://bharttollbox.in/",
-      "privacyPolicyUrl": null,
+      "privacyPolicyUrl": "https://sites.google.com/view/bharat-toolbox-privacy",
       "version": null,
       "releaseDate": null,
-      "lastUpdated": null,
+      "lastUpdated": "2026-09-09",
       "portfolioUpdatedAt": "2026-12-11T10:52:18.035Z",
-      "releaseNotes": [],
-      "whatsNew": null,
+      "releaseNotes": [
+        "Initial release of Bharat Toolbox.\nAll in one utility app with multiple tools:\nPDF tools, Student tools, Railway tools, Text tools,\nCalculator tools and more features.\nPerformance improvements and bug fixes."
+      ],
+      "whatsNew": "Initial release of Bharat Toolbox.\nAll in one utility app with multiple tools:\nPDF tools, Student tools, Railway tools, Text tools,\nCalculator tools and more features.\nPerformance improvements and bug fixes.",
       "transparentLogoUrl": null,
       "featureGraphicUrl": null,
       "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/bharat-toolbox/icon.png",
@@ -1222,9 +1232,9 @@
       "marketingEligible": true,
       "playVerification": {
         "available": true,
-        "verifiedAt": "2026-12-25T10:35:31.577Z",
-        "packageName": "com.bharattoolbox.app",
         "url": "https://play.google.com/store/apps/details?id=com.bharattoolbox.app",
+        "packageName": "com.bharattoolbox.app",
+        "verifiedAt": "2026-12-25T10:48:32.913Z",
         "region": "IN"
       },
       "callToAction": "View on Google Play",
@@ -1265,13 +1275,15 @@
         "Android"
       ],
       "websiteUrl": null,
-      "privacyPolicyUrl": null,
+      "privacyPolicyUrl": "https://sites.google.com/view/connect-puzzle-policy/home",
       "version": null,
       "releaseDate": null,
-      "lastUpdated": null,
+      "lastUpdated": "2026-06-20",
       "portfolioUpdatedAt": "2026-12-11T10:52:33.130Z",
-      "releaseNotes": [],
-      "whatsNew": null,
+      "releaseNotes": [
+        "What's New in this Update:\n- Big Performance Boost: The app is now much faster and smoother than before.\n- New Daily Rewards: Log in every day to claim exciting bonuses!\n- Enhanced UI: Improved game graphics and better puzzle-solving experience.\n- Progress Sync: Better cloud saving to ensure you never lose your game\ndata.\n- Bug Fixes: We've fixed minor issues for a more stable gameplay."
+      ],
+      "whatsNew": "What's New in this Update:\n- Big Performance Boost: The app is now much faster and smoother than before.\n- New Daily Rewards: Log in every day to claim exciting bonuses!\n- Enhanced UI: Improved game graphics and better puzzle-solving experience.\n- Progress Sync: Better cloud saving to ensure you never lose your game\ndata.\n- Bug Fixes: We've fixed minor issues for a more stable gameplay.",
       "transparentLogoUrl": null,
       "featureGraphicUrl": null,
       "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/icon.png",
@@ -1435,9 +1447,9 @@
       "marketingEligible": true,
       "playVerification": {
         "available": true,
-        "verifiedAt": "2026-12-25T10:35:32.122Z",
-        "packageName": "com.connect.puzzle.game",
         "url": "https://play.google.com/store/apps/details?id=com.connect.puzzle.game",
+        "packageName": "com.connect.puzzle.game",
+        "verifiedAt": "2026-12-25T10:48:33.329Z",
         "region": "IN"
       },
       "callToAction": "View on Google Play",
@@ -1480,13 +1492,15 @@
         "Android"
       ],
       "websiteUrl": null,
-      "privacyPolicyUrl": null,
+      "privacyPolicyUrl": "https://sites.google.com/view/ncertallinone/home",
       "version": null,
       "releaseDate": null,
-      "lastUpdated": null,
+      "lastUpdated": "2026-09-19",
       "portfolioUpdatedAt": "2026-12-11T10:52:46.432Z",
-      "releaseNotes": [],
-      "whatsNew": null,
+      "releaseNotes": [
+        "- Added new \"Send Feedback\" feature with star ratings.\n- Introduced \"My Support History\" to track your messages and admin replies.\n- Real-time notifications for admin responses.\n- Smooth animations and premium UI improvements in Settings.\n- General bug fixes and performance enhancements."
+      ],
+      "whatsNew": "- Added new \"Send Feedback\" feature with star ratings.\n- Introduced \"My Support History\" to track your messages and admin replies.\n- Real-time notifications for admin responses.\n- Smooth animations and premium UI improvements in Settings.\n- General bug fixes and performance enhancements.",
       "transparentLogoUrl": null,
       "featureGraphicUrl": null,
       "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/ncert-all-in-one/icon.png",
@@ -1631,8 +1645,8 @@
             "path": "apps/ncert-all-in-one/originals/screenshots/06.jpg",
             "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/ncert-all-in-one/originals/screenshots/06.jpg"
           },
-          "screenName": "Subject selection",
-          "featureDemonstrated": "Subject selection",
+          "screenName": "Question papers by year",
+          "featureDemonstrated": "Question papers by year",
           "displayOrder": 6
         },
         {
@@ -1679,8 +1693,8 @@
             "path": "apps/ncert-all-in-one/originals/screenshots/08.png",
             "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/ncert-all-in-one/originals/screenshots/08.png"
           },
-          "screenName": "Progress",
-          "featureDemonstrated": "Progress",
+          "screenName": "Mathematics chapter list",
+          "featureDemonstrated": "Mathematics chapter list",
           "displayOrder": 8
         }
       ],
@@ -1721,9 +1735,9 @@
       "marketingEligible": true,
       "playVerification": {
         "available": true,
-        "verifiedAt": "2026-12-25T10:35:32.694Z",
-        "packageName": "com.ncert.allinone",
         "url": "https://play.google.com/store/apps/details?id=com.ncert.allinone",
+        "packageName": "com.ncert.allinone",
+        "verifiedAt": "2026-12-25T10:48:33.661Z",
         "region": "IN"
       },
       "callToAction": "View on Google Play",
@@ -1767,13 +1781,15 @@
         "Android"
       ],
       "websiteUrl": null,
-      "privacyPolicyUrl": null,
+      "privacyPolicyUrl": "https://sites.google.com/view/privacypolicy-colorworldkids/home",
       "version": null,
       "releaseDate": null,
-      "lastUpdated": null,
+      "lastUpdated": "2026-11-27",
       "portfolioUpdatedAt": "2026-12-11T10:53:04.080Z",
-      "releaseNotes": [],
-      "whatsNew": null,
+      "releaseNotes": [
+        "🎨 Welcome to Color World Kids!\n• Added 50+ beautiful new coloring & drawing pages for kids\n• Improved My Gallery: instant, seamless viewing of saved artwork\n• Kid-safe ad experience fully compliant with Google Play Families Policy\n• Smooth performance, cute sound effects & magical confetti animations\n• Bug fixes and stability improvements"
+      ],
+      "whatsNew": "🎨 Welcome to Color World Kids!\n• Added 50+ beautiful new coloring & drawing pages for kids\n• Improved My Gallery: instant, seamless viewing of saved artwork\n• Kid-safe ad experience fully compliant with Google Play Families Policy\n• Smooth performance, cute sound effects & magical confetti animations\n• Bug fixes and stability improvements",
       "transparentLogoUrl": null,
       "featureGraphicUrl": null,
       "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/color-world-kids/icon.png",
@@ -2009,9 +2025,9 @@
       "marketingEligible": true,
       "playVerification": {
         "available": true,
-        "verifiedAt": "2026-12-25T10:35:33.132Z",
-        "packageName": "com.colorworldkids",
         "url": "https://play.google.com/store/apps/details?id=com.colorworldkids",
+        "packageName": "com.colorworldkids",
+        "verifiedAt": "2026-12-25T10:48:33.963Z",
         "region": "IN"
       },
       "callToAction": "View on Google Play",

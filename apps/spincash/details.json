@@ -30,13 +30,15 @@
     "Android"
   ],
   "websiteUrl": null,
-  "privacyPolicyUrl": null,
+  "privacyPolicyUrl": "https://sites.google.com/view/spincash1",
   "version": null,
   "releaseDate": null,
-  "lastUpdated": null,
+  "lastUpdated": "2026-12-09",
   "portfolioUpdatedAt": "2026-12-11T10:50:41.540Z",
-  "releaseNotes": [],
-  "whatsNew": null,
+  "releaseNotes": [
+    "Welcome to the latest version of SpinCash!\nWe’re glad you’re here.\nDrop in whenever you like and give the wheel a spin.\nThere’s a fresh round every 3 hours.\nHappy spinning!"
+  ],
+  "whatsNew": "Welcome to the latest version of SpinCash!\nWe’re glad you’re here.\nDrop in whenever you like and give the wheel a spin.\nThere’s a fresh round every 3 hours.\nHappy spinning!",
   "transparentLogoUrl": null,
   "featureGraphicUrl": null,
   "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash/icon.png",
@@ -151,9 +153,9 @@
   "marketingEligible": true,
   "playVerification": {
     "available": true,
-    "verifiedAt": "2026-12-25T10:35:28.805Z",
-    "packageName": "com.spincash.play.app",
     "url": "https://play.google.com/store/apps/details?id=com.spincash.play.app",
+    "packageName": "com.spincash.play.app",
+    "verifiedAt": "2026-12-25T10:48:30.848Z",
     "region": "IN"
   },
   "callToAction": "View on Google Play",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-25T10:35:33.132Z",
+  "generatedAt": "2026-12-25T10:48:33.963Z",
   "files": [
     {
       "kind": "icon",
@@ -1102,8 +1102,8 @@
         "path": "apps/ncert-all-in-one/originals/screenshots/06.jpg",
         "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/ncert-all-in-one/originals/screenshots/06.jpg"
       },
-      "screenName": "Subject selection",
-      "featureDemonstrated": "Subject selection",
+      "screenName": "Question papers by year",
+      "featureDemonstrated": "Question papers by year",
       "displayOrder": 6
     },
     {
@@ -1150,8 +1150,8 @@
         "path": "apps/ncert-all-in-one/originals/screenshots/08.png",
         "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/ncert-all-in-one/originals/screenshots/08.png"
       },
-      "screenName": "Progress",
-      "featureDemonstrated": "Progress",
+      "screenName": "Mathematics chapter list",
+      "featureDemonstrated": "Mathematics chapter list",
       "displayOrder": 8
     },
     {
