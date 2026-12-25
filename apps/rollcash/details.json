@@ -1,0 +1,188 @@
+{
+  "slug": "rollcash",
+  "name": "RollCash - Roll & Win Cash",
+  "description": "A casual Android rewards app where users tap to roll dice and collect coins.",
+  "shortDescription": "A casual Android rewards app where users tap to roll dice and collect coins.",
+  "category": "Entertainment",
+  "features": [
+    "Dice rolls",
+    "Daily bonus coins",
+    "Referral bonuses",
+    "Leaderboard"
+  ],
+  "plannedFeatures": [],
+  "packageName": "com.rollcash.app",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.rollcash.app",
+  "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-0",
+  "screenshotUrls": [
+    "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-1",
+    "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-2",
+    "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-6",
+    "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-7"
+  ],
+  "publicationStatus": "Published",
+  "id": "rollcash",
+  "developerName": "Nitesh Kumar",
+  "fullDescription": "A casual Android rewards app where users tap to roll dice and collect coins.",
+  "mainPurpose": "A casual Android rewards app where users tap to roll dice and collect coins.",
+  "benefits": [],
+  "targetAudience": [],
+  "supportedLanguages": [],
+  "supportedPlatforms": [
+    "Android"
+  ],
+  "websiteUrl": null,
+  "privacyPolicyUrl": null,
+  "version": null,
+  "releaseDate": null,
+  "lastUpdated": null,
+  "portfolioUpdatedAt": "2026-12-11T10:51:27.852Z",
+  "releaseNotes": [],
+  "whatsNew": null,
+  "transparentLogoUrl": null,
+  "featureGraphicUrl": null,
+  "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/icon.png",
+  "screenshots": [
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-1",
+      "path": "apps/rollcash/screenshots/01.jpg",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/screenshots/01.jpg",
+      "sha256": "f5f79941df41a651634a83c862a1244e34febd6789e2bd490e56d7c148af0bf4",
+      "format": "jpg",
+      "width": 166,
+      "height": 296,
+      "size": 31122,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/flBdJwNtklhBufkgpxz0SO11tR7TKmNyNoPcUskNO5Yv3-kPwJVJ6SJiUSgdT7Iv5CE0-KJJXgc_8sNSDp2wLQ=s0",
+        "sha256": "385c09a15a7fad72513f699f65c3ada294f37f2dec824a5abc2824eb80cf2821",
+        "format": "jpg",
+        "width": 720,
+        "height": 1280,
+        "size": 132043,
+        "path": "apps/rollcash/originals/screenshots/01.jpg",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/originals/screenshots/01.jpg"
+      },
+      "screenName": "Dice roll",
+      "featureDemonstrated": "Dice roll",
+      "displayOrder": 1
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-2",
+      "path": "apps/rollcash/screenshots/02.jpg",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/screenshots/02.jpg",
+      "sha256": "8c73b7b30e6cc9d4eee4ca7ae86c6410458d7c5b4c23090431d79d23c94478d0",
+      "format": "jpg",
+      "width": 166,
+      "height": 296,
+      "size": 33002,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/s9UnLAVVPStY3A8nw9MP8LnLefQ_-gzYMqdKYJWPcCkhTyVQnDsIrlLTu5MocCOC7n6QWFrjRh2MgviDWxE_PNQ=s0",
+        "sha256": "69988ccfa991287664899f481a80aff1963dbd6edbe13e2ce27d0641750b6d3b",
+        "format": "jpg",
+        "width": 720,
+        "height": 1280,
+        "size": 136005,
+        "path": "apps/rollcash/originals/screenshots/02.jpg",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/originals/screenshots/02.jpg"
+      },
+      "screenName": "Roll result",
+      "featureDemonstrated": "Roll result",
+      "displayOrder": 2
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-6",
+      "path": "apps/rollcash/screenshots/03.jpg",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/screenshots/03.jpg",
+      "sha256": "6381ae02058b88b43f42fe5ac6ea9f28bb878b62b12fbdeaa98ce8098d010acc",
+      "format": "jpg",
+      "width": 166,
+      "height": 296,
+      "size": 29214,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/UEjBWYFKRT3NF1nITFD8jQeZtmlz0RLQZVkGJX7FShHBV8H_WpTK4CpvhTCnP6M4_ufv_PqkP1brgDN-Qvge6Q=s0",
+        "sha256": "dc3bf9eaf1829202518109b00f8e9a7fa7ada8bb7280bdfa35b0d2219c05d785",
+        "format": "jpg",
+        "width": 720,
+        "height": 1280,
+        "size": 131820,
+        "path": "apps/rollcash/originals/screenshots/03.jpg",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/originals/screenshots/03.jpg"
+      },
+      "screenName": "Roll history",
+      "featureDemonstrated": "Roll history",
+      "displayOrder": 3
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-7",
+      "path": "apps/rollcash/screenshots/04.jpg",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/screenshots/04.jpg",
+      "sha256": "39a5f966824b369d89aa16f7f4e5f86bdf5c5e9b32b85028dff83ed4dd6e079b",
+      "format": "jpg",
+      "width": 166,
+      "height": 296,
+      "size": 30845,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/Mwi3QttRSECe_LSLgRnCGYCKIsk8CSxMLfqiKtQpDjZKSiZYUAgM1HNMlodNzSP84MalySHq2-bFJOzSvBSTsA=s0",
+        "sha256": "7b2c71f8913c4f93000e8a3c3cfe7a5956256251122b10b26307716645cf54c7",
+        "format": "jpg",
+        "width": 720,
+        "height": 1280,
+        "size": 143027,
+        "path": "apps/rollcash/originals/screenshots/04.jpg",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/originals/screenshots/04.jpg"
+      },
+      "screenName": "Help and support",
+      "featureDemonstrated": "Help and support",
+      "displayOrder": 4
+    }
+  ],
+  "screenRecordings": [],
+  "promotionalVideos": [],
+  "originalIcon": {
+    "url": "https://play-lh.googleusercontent.com/An_Ft-9Cq-C2q4iS1hZjjABkUKnoEJKDQKtalPVea-2WWp6G6ri9V8ElQFB4mF8rd69KV--5TvHefenC5t1daO0=s0",
+    "sha256": "77ae6fd3f24d49700389d2af849b049e46428c50592764974c0351355bbe60bb",
+    "format": "png",
+    "width": 512,
+    "height": 512,
+    "size": 647823,
+    "path": "apps/rollcash/originals/icon.png",
+    "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/rollcash/originals/icon.png"
+  },
+  "screenRecordingUrls": [],
+  "promotionalVideoUrls": [],
+  "primaryColor": null,
+  "secondaryColor": null,
+  "brandColors": [],
+  "keywords": [
+    "RollCash - Roll & Win Cash",
+    "Entertainment",
+    "Dice rolls",
+    "Daily bonus coins",
+    "Referral bonuses",
+    "Leaderboard"
+  ],
+  "hashtags": [
+    "#rollcash",
+    "#AndroidApps"
+  ],
+  "marketingRestrictions": [
+    "Use only confirmed features. Do not present mockups, sample balances or quotes as actual user results.",
+    "Never promise income, guaranteed rewards or withdrawals. Never invent rewards.",
+    "Do not imply official affiliation. For children, use age-appropriate content and protect privacy."
+  ],
+  "verifiedClaims": [],
+  "marketingEligible": true,
+  "playVerification": {
+    "available": true,
+    "verifiedAt": "2026-12-25T10:35:29.991Z",
+    "packageName": "com.rollcash.app",
+    "url": "https://play.google.com/store/apps/details?id=com.rollcash.app",
+    "region": "IN"
+  },
+  "callToAction": "View on Google Play",
+  "downloadUrl": "https://nitesh-kumar-portfolio.web.app/downloads/rollcash.zip"
+}

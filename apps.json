@@ -1,0 +1,259 @@
+[
+  {
+    "slug": "spincash",
+    "name": "SpinCash – Spin & Earn Rewards",
+    "description": "A casual app built around a daily prize wheel, mini-games and reward points.",
+    "shortDescription": "A casual app built around a daily prize wheel, mini-games and reward points.",
+    "category": "Entertainment",
+    "features": [
+      "Daily wheel",
+      "Mini-games",
+      "Bonus rewards"
+    ],
+    "plannedFeatures": [],
+    "packageName": "com.spincash.play.app",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.spincash.play.app",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-0",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-1",
+      "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-2",
+      "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-4"
+    ],
+    "publicationStatus": "Published"
+  },
+  {
+    "slug": "spincash-pro",
+    "name": "SpinCash Pro – Watch & Earn",
+    "description": "An Android rewards app with video tasks, daily check-ins and a community chat.",
+    "shortDescription": "An Android rewards app with video tasks, daily check-ins and a community chat.",
+    "category": "Entertainment",
+    "features": [
+      "Video tasks",
+      "Daily check-ins",
+      "Community chat"
+    ],
+    "plannedFeatures": [],
+    "packageName": "com.spincash.pro",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.spincash.pro",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-0",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-1",
+      "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-6",
+      "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-8"
+    ],
+    "publicationStatus": "Published"
+  },
+  {
+    "slug": "rollcash",
+    "name": "RollCash - Roll & Win Cash",
+    "description": "A casual Android rewards app where users tap to roll dice and collect coins.",
+    "shortDescription": "A casual Android rewards app where users tap to roll dice and collect coins.",
+    "category": "Entertainment",
+    "features": [
+      "Dice rolls",
+      "Daily bonus coins",
+      "Referral bonuses",
+      "Leaderboard"
+    ],
+    "plannedFeatures": [],
+    "packageName": "com.rollcash.app",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.rollcash.app",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-0",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-1",
+      "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-2",
+      "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-6",
+      "https://nitesh-kumar-portfolio.web.app/media/source-rollcash-rollcash-7"
+    ],
+    "publicationStatus": "Published"
+  },
+  {
+    "slug": "scratchcash",
+    "name": "ScratchCash – Scratch & Earn",
+    "description": "An Android rewards app where users reveal coins on digital scratch cards and track them in a wallet.",
+    "shortDescription": "An Android rewards app where users reveal coins on digital scratch cards and track them in a wallet.",
+    "category": "Entertainment",
+    "features": [
+      "Daily scratch cards",
+      "Scratch history",
+      "Coin wallet",
+      "Google Sign-In"
+    ],
+    "plannedFeatures": [],
+    "packageName": "com.scratchcash.app",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.scratchcash.app",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-scratchcash-scratchcash-0",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/media/source-scratchcash-scratchcash-1",
+      "https://nitesh-kumar-portfolio.web.app/media/source-scratchcash-scratchcash-3",
+      "https://nitesh-kumar-portfolio.web.app/media/source-scratchcash-scratchcash-4",
+      "https://nitesh-kumar-portfolio.web.app/media/source-scratchcash-scratchcash-5",
+      "https://nitesh-kumar-portfolio.web.app/media/source-scratchcash-scratchcash-6",
+      "https://nitesh-kumar-portfolio.web.app/media/source-scratchcash-scratchcash-7"
+    ],
+    "publicationStatus": "Published"
+  },
+  {
+    "slug": "tapcash",
+    "name": "TapCash – Earn Rewards",
+    "description": "A casual tapping game with a daily wheel and loyalty rewards.",
+    "shortDescription": "A casual tapping game with a daily wheel and loyalty rewards.",
+    "category": "Entertainment",
+    "features": [
+      "Coin tapping",
+      "Daily wheel",
+      "Streak milestones"
+    ],
+    "plannedFeatures": [],
+    "packageName": "com.tapcash.rewards",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.tapcash.rewards",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-0",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-1",
+      "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-3",
+      "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-5",
+      "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-8"
+    ],
+    "publicationStatus": "Published"
+  },
+  {
+    "slug": "bharat-toolbox",
+    "name": "Bharat Toolbox – Tools",
+    "description": "An Android utility app that brings everyday calculations and student tools together.",
+    "shortDescription": "An Android utility app that brings everyday calculations and student tools together.",
+    "category": "Tools",
+    "features": [
+      "Age calculator",
+      "Birthday countdown",
+      "Petrol cost calculator",
+      "Student utilities"
+    ],
+    "plannedFeatures": [],
+    "packageName": "com.bharattoolbox.app",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.bharattoolbox.app",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-bharat-toolbox-bharat-toolbox-0",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/media/source-bharat-toolbox-bharat-toolbox-1",
+      "https://nitesh-kumar-portfolio.web.app/media/source-bharat-toolbox-bharat-toolbox-2",
+      "https://nitesh-kumar-portfolio.web.app/media/source-bharat-toolbox-bharat-toolbox-3",
+      "https://nitesh-kumar-portfolio.web.app/media/source-bharat-toolbox-bharat-toolbox-4",
+      "https://nitesh-kumar-portfolio.web.app/media/source-bharat-toolbox-bharat-toolbox-5",
+      "https://nitesh-kumar-portfolio.web.app/media/source-bharat-toolbox-bharat-toolbox-6",
+      "https://nitesh-kumar-portfolio.web.app/media/source-bharat-toolbox-bharat-toolbox-7",
+      "https://nitesh-kumar-portfolio.web.app/media/source-bharat-toolbox-bharat-toolbox-8"
+    ],
+    "publicationStatus": "Published"
+  },
+  {
+    "slug": "connect-puzzle",
+    "name": "Connect Puzzle - Line Game",
+    "description": "Connect matching colored dots and fill the board without crossing lines.",
+    "shortDescription": "Connect matching colored dots and fill the board without crossing lines.",
+    "category": "Puzzle",
+    "features": [
+      "Color-matching puzzles",
+      "Hints",
+      "Themes",
+      "Offline play"
+    ],
+    "plannedFeatures": [],
+    "packageName": "com.connect.puzzle.game",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.connect.puzzle.game",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-0",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-1",
+      "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-2",
+      "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-6",
+      "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-7",
+      "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-8"
+    ],
+    "publicationStatus": "Published"
+  },
+  {
+    "slug": "ncert-all-in-one",
+    "name": "NCERT All In One",
+    "description": "An independent learning app with study materials and practice resources.",
+    "shortDescription": "An independent learning app with study materials and practice resources.",
+    "category": "Education",
+    "features": [
+      "Study resources for Classes 1–12",
+      "Revision notes",
+      "Practice quizzes"
+    ],
+    "plannedFeatures": [],
+    "packageName": "com.ncert.allinone",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.ncert.allinone",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-ncert-all-in-one-ncert-all-in-one-0",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/media/source-ncert-all-in-one-ncert-all-in-one-1",
+      "https://nitesh-kumar-portfolio.web.app/media/source-ncert-all-in-one-ncert-all-in-one-2",
+      "https://nitesh-kumar-portfolio.web.app/media/source-ncert-all-in-one-ncert-all-in-one-3",
+      "https://nitesh-kumar-portfolio.web.app/media/source-ncert-all-in-one-ncert-all-in-one-4",
+      "https://nitesh-kumar-portfolio.web.app/media/source-ncert-all-in-one-ncert-all-in-one-5",
+      "https://nitesh-kumar-portfolio.web.app/media/source-ncert-all-in-one-ncert-all-in-one-6",
+      "https://nitesh-kumar-portfolio.web.app/media/source-ncert-all-in-one-ncert-all-in-one-7",
+      "https://nitesh-kumar-portfolio.web.app/media/source-ncert-all-in-one-ncert-all-in-one-8"
+    ],
+    "publicationStatus": "Published"
+  },
+  {
+    "slug": "color-world-kids",
+    "name": "Color World Kids",
+    "description": "An offline Android coloring and drawing app with themed pages, creative brushes and a gallery for saved artwork.",
+    "shortDescription": "An offline Android coloring and drawing app with themed pages, creative brushes and a gallery for saved artwork.",
+    "category": "Art & Design",
+    "features": [
+      "Themed coloring pages",
+      "Drawing tools and stickers",
+      "Undo and redo",
+      "On-device gallery"
+    ],
+    "plannedFeatures": [],
+    "packageName": "com.colorworldkids",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.colorworldkids",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-color-world-kids-color-world-kids-0",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/media/source-color-world-kids-color-world-kids-1",
+      "https://nitesh-kumar-portfolio.web.app/media/source-color-world-kids-color-world-kids-2",
+      "https://nitesh-kumar-portfolio.web.app/media/source-color-world-kids-color-world-kids-3",
+      "https://nitesh-kumar-portfolio.web.app/media/source-color-world-kids-color-world-kids-4",
+      "https://nitesh-kumar-portfolio.web.app/media/source-color-world-kids-color-world-kids-5",
+      "https://nitesh-kumar-portfolio.web.app/media/source-color-world-kids-color-world-kids-6",
+      "https://nitesh-kumar-portfolio.web.app/media/source-color-world-kids-color-world-kids-7",
+      "https://nitesh-kumar-portfolio.web.app/media/source-color-world-kids-color-world-kids-8"
+    ],
+    "publicationStatus": "Published"
+  },
+  {
+    "slug": "vibecall",
+    "name": "VibeCall",
+    "description": "A social video communication app designed for one-to-one video conversations and private messaging.",
+    "shortDescription": "A social video communication app designed for one-to-one video conversations and private messaging.",
+    "category": "Social",
+    "features": [],
+    "plannedFeatures": [
+      "Random video calling",
+      "One-to-one video conversations",
+      "Private messaging",
+      "Friends system",
+      "Coin wallet",
+      "Verified creator profiles",
+      "User reporting and blocking",
+      "Privacy and safety controls"
+    ],
+    "packageName": "com.vibecall.app",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.vibecall.app",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/images/apps/vibecall/logo.webp",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/images/apps/vibecall/home.webp",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/vibecall/random-call.webp",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/vibecall/match-found.webp",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/vibecall/incoming-call.webp",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/vibecall/private-call.webp",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/vibecall/explore.webp",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/vibecall/text-chat.webp",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/vibecall/friends.webp"
+    ],
+    "publicationStatus": "Closed Testing"
+  }
+]

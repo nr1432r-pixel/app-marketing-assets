@@ -1,0 +1,136 @@
+name: Verify and mirror public assets
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+permissions:
+  contents: write
+concurrency: portfolio-assets
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate catalog and copy changed public assets
+        shell: python
+        run: |
+          """Synchronize a dedicated, clean public asset checkout. No Firebase credentials."""
+          import hashlib, io, json, re, sys, urllib.request, zipfile
+          from pathlib import Path
+          
+          site = "https://nitesh-kumar-portfolio.web.app"
+          raw = "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/"
+          root = Path.cwd()
+          if not (root / ".git").is_dir() or (root / "firebase.json").exists():
+              sys.exit("Run in the dedicated asset checkout only")
+          
+          def check(value, label):
+              if not value:
+                  raise ValueError(label)
+          
+          def download(path, limit=25*1024**2):
+              with urllib.request.urlopen(site + path, timeout=60) as response:
+                  check(response.status == 200 and response.url == site + path, path)
+                  b = response.read(limit + 1)
+                  check(0 < len(b) <= limit, path)
+                  return b
+          
+          def read(path):
+              b = download(path)
+              check(not re.search(rb'(?i)(private_key|-----BEGIN |firebaseAdmin|service_account|access_token|refresh_token|g(hp|ho|hu|hs|hr)_\w{30}|[?&](token|signature|key|auth|secret|x-goog-signature)=|@.*?\.gserviceaccount\.com)', b), "Sensitive field")
+              return json.loads(b)
+          
+          def encode(obj):
+              return (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode()
+          
+          def digest(data):
+              return hashlib.sha256(data).hexdigest()
+          
+          marketing = read("/marketing.json")
+          manifest = read("/assets.json")
+          basic = read("/marketing/apps.json")
+          published = read("/published-apps.json")
+          apps = marketing["apps"]
+          slugs = [a["slug"] for a in apps]
+          check(len(slugs) == len(set(slugs)) and all(re.fullmatch("[a-z0-9-]{1,120}", s) for s in slugs), "Invalid IDs")
+          check(marketing["schemaVersion"] == manifest["schemaVersion"] == "1.0", "Schema changed")
+          check([a["slug"] for a in basic] == slugs, "Snapshot changed")
+          check([a for a in apps if a["marketingEligible"]] == published, "Eligibility mismatch")
+          for a in published:
+              proof = a["playVerification"]
+              check(a["publicationStatus"] == "Published" and proof["available"] and
+                    proof["url"] == a["playStoreUrl"] and proof["packageName"] == a["packageName"], "Invalid Play listing")
+          files = {"apps.json": encode(basic), "marketing.json": encode(marketing),
+                   "assets.json": encode(manifest), "published-apps.json": encode(published)}
+          for a, old in zip(apps, basic):
+              check(all(a[k] == v for k, v in old.items()), "Mixed app versions")
+              folder = "apps/" + a["slug"] + "/"
+              files[folder+"details.json"] = encode(a)
+              files[folder+"brand.json"] = encode({k:a[k] for k in ["primaryColor", "secondaryColor", "brandColors"]})
+              items = [f for f in manifest["files"] if f["path"].startswith(folder)]
+              check([f for f in items if f["kind"] == "screenshot"] == a["screenshots"], "Incomplete screenshots")
+              check([f["url"] for f in items if f["kind"] == "icon"] == ([a["iconUrl"]] if a["iconUrl"] else []), "Incomplete icon")
+              check([f for f in items if f["kind"] == "screenRecording"] == a["screenRecordings"], "Incomplete recordings")
+              check([f for f in items if f["kind"] == "promotionalVideo"] == a["promotionalVideos"], "Incomplete promos")
+          changed = 0
+          archive = None
+          for f in manifest["files"]:
+              path = f["path"]
+              check(re.fullmatch(r'apps/[a-z0-9-]+/(?:(?:icon|logo|feature-graphic|screenshots/\d+)\.(?:webp|png|jpg|avif)|(?:recordings|promotional-videos)/[a-f0-9-]{36}\.mp4)',path)
+                    and path.split("/")[1] in slugs and path not in files and f["backupUrl"] == raw + path, "Unsafe asset path")
+              file = Path(path)
+              check(not file.is_symlink() and file.resolve().is_relative_to(root), "Unsafe target")
+              b = file.read_bytes() if file.is_file() else b""
+              if digest(b) != f["sha256"]:
+                  if archive is None:
+                      try:
+                          archive = zipfile.ZipFile(io.BytesIO(download("/marketing-assets.zip", 31*1024**2)))
+                      except urllib.error.HTTPError as e:
+                          if e.code != 413:
+                              raise
+                          archive = False
+                  if archive and path in archive.namelist():
+                      check(archive.getinfo(path).file_size <= 24*1024**2, "Too large")
+                      b = archive.read(path)
+                  else:
+                      b = download("/marketing/" + path)
+                  changed += 1
+              check(digest(b) == f["sha256"] and len(b) == f["size"], "Asset integrity mismatch")
+              files[path] = b
+              if f.get("original"):
+                  original = f["original"]
+                  dest = original["path"]
+                  check(re.fullmatch(r'apps/[a-z0-9-]+/originals/(?:icon|screenshots/\d+)\.(?:webp|png|jpg|avif)',dest)
+                        and original["backupUrl"] == raw + dest and dest not in files, "Invalid original")
+                  path = Path(dest)
+                  check(not path.is_symlink() and path.resolve().is_relative_to(root), "Invalid destination")
+                  b = path.read_bytes() if path.is_file() else b""
+                  if digest(b) != original["sha256"]:
+                      check(re.fullmatch(r'https://play-lh\.googleusercontent\.com/[\w-]+=s0',original["url"]), "Unexpected original host")
+                      with urllib.request.urlopen(original["url"],timeout=45) as r:
+                          b = r.read(8388609)
+                      changed += 1
+                  check(len(b) == original["size"] and digest(b) == original["sha256"], "Play original changed")
+                  files[dest] = b
+          check(read("/assets.json") == manifest and read("/marketing.json") == marketing, "Concurrent edit. Retry.")
+          # All network reads and checks precede any writes. Only the final commit is public.
+          for path, b in files.items():
+              dest = Path(path)
+              check(not dest.is_symlink() and dest.resolve().is_relative_to(root), "Unsafe target")
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              if not dest.exists() or dest.read_bytes() != b:
+                  dest.write_bytes(b)
+          for path in Path("apps").rglob("*"):
+              if path.is_file() and path.as_posix() not in files:
+                  path.unlink()
+          print(f"Validated {len(apps)} apps, {len(published)} eligible, {len(manifest['files'])} assets, {changed} downloaded")
+      - name: Publish validated changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- apps.json assets.json marketing.json published-apps.json
+          if [ -d apps ] || git ls-files apps | grep -q .; then git add -A -- apps; fi
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Sync validated public portfolio assets"
+          git push origin HEAD:main

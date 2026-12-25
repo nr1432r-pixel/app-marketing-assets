@@ -1,0 +1,161 @@
+{
+  "slug": "spincash",
+  "name": "SpinCash – Spin & Earn Rewards",
+  "description": "A casual app built around a daily prize wheel, mini-games and reward points.",
+  "shortDescription": "A casual app built around a daily prize wheel, mini-games and reward points.",
+  "category": "Entertainment",
+  "features": [
+    "Daily wheel",
+    "Mini-games",
+    "Bonus rewards"
+  ],
+  "plannedFeatures": [],
+  "packageName": "com.spincash.play.app",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.spincash.play.app",
+  "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-0",
+  "screenshotUrls": [
+    "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-1",
+    "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-2",
+    "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-4"
+  ],
+  "publicationStatus": "Published",
+  "id": "spincash",
+  "developerName": "Nitesh Kumar",
+  "fullDescription": "A casual app built around a daily prize wheel, mini-games and reward points.",
+  "mainPurpose": "A casual app built around a daily prize wheel, mini-games and reward points.",
+  "benefits": [],
+  "targetAudience": [],
+  "supportedLanguages": [],
+  "supportedPlatforms": [
+    "Android"
+  ],
+  "websiteUrl": null,
+  "privacyPolicyUrl": null,
+  "version": null,
+  "releaseDate": null,
+  "lastUpdated": null,
+  "portfolioUpdatedAt": "2026-12-11T10:50:41.540Z",
+  "releaseNotes": [],
+  "whatsNew": null,
+  "transparentLogoUrl": null,
+  "featureGraphicUrl": null,
+  "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash/icon.png",
+  "screenshots": [
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-1",
+      "path": "apps/spincash/screenshots/01.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash/screenshots/01.png",
+      "sha256": "f6316bc7bdbfce2fcd19a259d301f49577453acd01161e050d32a51ecd858671",
+      "format": "png",
+      "width": 137,
+      "height": 296,
+      "size": 50072,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/hAQFi6_6Q_vfuPRigUTkzEvLvwdUidAOiAzmSxtp_gVuicx4SJUSsxpInMUhA9OzDmwgykoO90Q4Xt7_RdS8hg=s0",
+        "sha256": "eb06046d8c081b543c25d9e1a76433d7767a51239e124ccca890bee92e94fbce",
+        "format": "png",
+        "width": 854,
+        "height": 1842,
+        "size": 1246670,
+        "path": "apps/spincash/originals/screenshots/01.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash/originals/screenshots/01.png"
+      },
+      "screenName": "Daily wheel",
+      "featureDemonstrated": "Daily wheel",
+      "displayOrder": 1
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-2",
+      "path": "apps/spincash/screenshots/02.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash/screenshots/02.png",
+      "sha256": "53624555e50376b0d01d552b1c986ba06025c158e77d7c2ef2e9886f5b06a8d3",
+      "format": "png",
+      "width": 137,
+      "height": 296,
+      "size": 46752,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/jmDUy8OfMf4gUVpTzb3YJTqfEevm9Lw2HB8Bb6xwc0Xb7KdOHCHn5aHgUuoirYf1aCTvdE0BLrBBClYfuYL4=s0",
+        "sha256": "b4c8a1bdeecbe1cfe952989d79a1e21ebea00f37ecd8c05b3fbcc0826d0ed64c",
+        "format": "png",
+        "width": 853,
+        "height": 1844,
+        "size": 1273272,
+        "path": "apps/spincash/originals/screenshots/02.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash/originals/screenshots/02.png"
+      },
+      "screenName": "Spin result",
+      "featureDemonstrated": "Spin result",
+      "displayOrder": 2
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-spincash-spincash-4",
+      "path": "apps/spincash/screenshots/03.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash/screenshots/03.png",
+      "sha256": "bd46f76a4c7eab950e1adac3dd2b85d3747a3fb08b98d50d2629ed824f3b0563",
+      "format": "png",
+      "width": 137,
+      "height": 296,
+      "size": 46917,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/CNYfVYSEJCVWIFdbnhA7vTRKm-wQHI1VmjoX7mNtDstV5YwuRi6lGtS5kIAiqOBMGNiiAsQCyyANvy6fQXgiVg=s0",
+        "sha256": "538b23674365cb840da81984725c70d50cf3b6f5b3bf126ee85e74faaa816ab6",
+        "format": "png",
+        "width": 853,
+        "height": 1844,
+        "size": 1213672,
+        "path": "apps/spincash/originals/screenshots/03.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash/originals/screenshots/03.png"
+      },
+      "screenName": "Spin history",
+      "featureDemonstrated": "Spin history",
+      "displayOrder": 3
+    }
+  ],
+  "screenRecordings": [],
+  "promotionalVideos": [],
+  "originalIcon": {
+    "url": "https://play-lh.googleusercontent.com/qI0QPWWmarINY1b-3zLwtshR8UgRW_lQ2y13pxpUtNzr1yrzdeUTqV1IC8v5CnI1OTFjfiDdPfuRsWMKqa8YLQ=s0",
+    "sha256": "f8f2f60d457fbee85b54f0a5d9dadb893005fa78468eff0344dee194f11914e2",
+    "format": "png",
+    "width": 512,
+    "height": 512,
+    "size": 490940,
+    "path": "apps/spincash/originals/icon.png",
+    "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash/originals/icon.png"
+  },
+  "screenRecordingUrls": [],
+  "promotionalVideoUrls": [],
+  "primaryColor": null,
+  "secondaryColor": null,
+  "brandColors": [],
+  "keywords": [
+    "SpinCash – Spin & Earn Rewards",
+    "Entertainment",
+    "Daily wheel",
+    "Mini-games",
+    "Bonus rewards"
+  ],
+  "hashtags": [
+    "#spincash",
+    "#AndroidApps"
+  ],
+  "marketingRestrictions": [
+    "Use only confirmed features. Do not present mockups, sample balances or quotes as actual user results.",
+    "Never promise income, guaranteed rewards or withdrawals. Never invent rewards.",
+    "Do not imply official affiliation. For children, use age-appropriate content and protect privacy."
+  ],
+  "verifiedClaims": [],
+  "marketingEligible": true,
+  "playVerification": {
+    "available": true,
+    "verifiedAt": "2026-12-25T10:35:28.805Z",
+    "packageName": "com.spincash.play.app",
+    "url": "https://play.google.com/store/apps/details?id=com.spincash.play.app",
+    "region": "IN"
+  },
+  "callToAction": "View on Google Play",
+  "downloadUrl": "https://nitesh-kumar-portfolio.web.app/downloads/spincash.zip"
+}

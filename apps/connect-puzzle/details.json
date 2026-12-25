@@ -1,0 +1,213 @@
+{
+  "slug": "connect-puzzle",
+  "name": "Connect Puzzle - Line Game",
+  "description": "Connect matching colored dots and fill the board without crossing lines.",
+  "shortDescription": "Connect matching colored dots and fill the board without crossing lines.",
+  "category": "Puzzle",
+  "features": [
+    "Color-matching puzzles",
+    "Hints",
+    "Themes",
+    "Offline play"
+  ],
+  "plannedFeatures": [],
+  "packageName": "com.connect.puzzle.game",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.connect.puzzle.game",
+  "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-0",
+  "screenshotUrls": [
+    "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-1",
+    "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-2",
+    "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-6",
+    "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-7",
+    "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-8"
+  ],
+  "publicationStatus": "Published",
+  "id": "connect-puzzle",
+  "developerName": "Nitesh Kumar",
+  "fullDescription": "Connect matching colored dots and fill the board without crossing lines.",
+  "mainPurpose": "Connect matching colored dots and fill the board without crossing lines.",
+  "benefits": [],
+  "targetAudience": [],
+  "supportedLanguages": [],
+  "supportedPlatforms": [
+    "Android"
+  ],
+  "websiteUrl": null,
+  "privacyPolicyUrl": null,
+  "version": null,
+  "releaseDate": null,
+  "lastUpdated": null,
+  "portfolioUpdatedAt": "2026-12-11T10:52:33.130Z",
+  "releaseNotes": [],
+  "whatsNew": null,
+  "transparentLogoUrl": null,
+  "featureGraphicUrl": null,
+  "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/icon.png",
+  "screenshots": [
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-1",
+      "path": "apps/connect-puzzle/screenshots/01.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/screenshots/01.png",
+      "sha256": "a3d71f484d4e6dfff4421670b0631c121687508d01ce728de34fd8fa5e1c26d5",
+      "format": "png",
+      "width": 185,
+      "height": 296,
+      "size": 88813,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/0OqcSEaswQA_rG8-O6dhfoRs3BrZznYPv2GXg0Ws2IQ8yXnacM6i6bGj_HiaMblXxtLI5TDWg_RXsBc3eFk=s0",
+        "sha256": "5cb3245a65a193f012679a065d2c3f1d02b0cc2cd97b664487e3d11cb9df2fa5",
+        "format": "png",
+        "width": 800,
+        "height": 1280,
+        "size": 1826480,
+        "path": "apps/connect-puzzle/originals/screenshots/01.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/originals/screenshots/01.png"
+      },
+      "screenName": "Game dashboard",
+      "featureDemonstrated": "Game dashboard",
+      "displayOrder": 1
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-2",
+      "path": "apps/connect-puzzle/screenshots/02.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/screenshots/02.png",
+      "sha256": "fe56372cbb716a680c7dcd5c3cb02fef3994609d57cc10eca40c513819cb949a",
+      "format": "png",
+      "width": 185,
+      "height": 296,
+      "size": 83807,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/tsT-mT52pCDC-iEA4u4reufEw2TAyRaILdtKLA1QJQRd3MqbqzFo57J06C5HbPY8SQMpeXDYtWey-pdJzrp7lg=s0",
+        "sha256": "d6ba8a6acc23f735ddf4af1d416a1f074b1f50d412c8be9d56a1988d65f4915d",
+        "format": "png",
+        "width": 800,
+        "height": 1280,
+        "size": 1718241,
+        "path": "apps/connect-puzzle/originals/screenshots/02.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/originals/screenshots/02.png"
+      },
+      "screenName": "Puzzle board",
+      "featureDemonstrated": "Puzzle board",
+      "displayOrder": 2
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-6",
+      "path": "apps/connect-puzzle/screenshots/03.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/screenshots/03.png",
+      "sha256": "15b6095b3e52a46ded2d2aea0749f09fea2b01fd0f3c02a2040ecab9d616d2e4",
+      "format": "png",
+      "width": 185,
+      "height": 296,
+      "size": 89982,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/2YdPVKsDRvM1sRmh931JqphMsZ7UGJ3Rsqy9zFlarAGJO60O51p-s92wOjyfKRJtn7p7W9tvQEduMuT3CK-q=s0",
+        "sha256": "0b918fd6d4f802f0d65ad62d94561be4c9b0615667eb8d56b526b07e70bf8760",
+        "format": "png",
+        "width": 800,
+        "height": 1280,
+        "size": 1887804,
+        "path": "apps/connect-puzzle/originals/screenshots/03.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/originals/screenshots/03.png"
+      },
+      "screenName": "Level map",
+      "featureDemonstrated": "Level map",
+      "displayOrder": 3
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-7",
+      "path": "apps/connect-puzzle/screenshots/04.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/screenshots/04.png",
+      "sha256": "04f90292905ea2e2cd5f25b74a1e76ebec71ca729a827baf4bda5105ec9a43a2",
+      "format": "png",
+      "width": 185,
+      "height": 296,
+      "size": 83667,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/DuEEQkfHMts78XzrlAXlhms9hJVJhPHmMJvD8QhiglLGO-kElnS6j3Xb7ZiIOlPU8muPQdnY1Prrn4t94s647A=s0",
+        "sha256": "e8773f44409c83bd61a1f0aa91f1dd499f1dade05c0bf76f767353ca7e8044e8",
+        "format": "png",
+        "width": 800,
+        "height": 1280,
+        "size": 1746916,
+        "path": "apps/connect-puzzle/originals/screenshots/04.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/originals/screenshots/04.png"
+      },
+      "screenName": "Shop",
+      "featureDemonstrated": "Shop",
+      "displayOrder": 4
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-connect-puzzle-connect-puzzle-8",
+      "path": "apps/connect-puzzle/screenshots/05.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/screenshots/05.png",
+      "sha256": "9eca6b733c877a545016984262d0a18f841e6a68230b870b1ae1cec9bf103066",
+      "format": "png",
+      "width": 185,
+      "height": 296,
+      "size": 82850,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/xugX5BFwuub6P9kKF-C5E_tWcgg7FoYMquDU_Hd0M_iYDOVOC66pSMlkQe1a80GXPBNTXemxOF59_lYywfcP=s0",
+        "sha256": "b3a1c5b26c91db888f05a1eb6e635f45bb4c4262a06cd902469e444bc7b9d6be",
+        "format": "png",
+        "width": 800,
+        "height": 1280,
+        "size": 1733753,
+        "path": "apps/connect-puzzle/originals/screenshots/05.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/originals/screenshots/05.png"
+      },
+      "screenName": "Shop",
+      "featureDemonstrated": "Shop",
+      "displayOrder": 5
+    }
+  ],
+  "screenRecordings": [],
+  "promotionalVideos": [],
+  "originalIcon": {
+    "url": "https://play-lh.googleusercontent.com/H3hviGpdKvxsaVxxs0T9eQmROeEn4VsIHkl0dTJKp3guroANca53ASE1I3lyxr55cnLCRAk3fsyAAa28VQKq=s0",
+    "sha256": "947bcbdd1d7b72397d2cf6c837cd84fe3a901b56779fb4e7d78a8336f52f572d",
+    "format": "png",
+    "width": 512,
+    "height": 512,
+    "size": 276010,
+    "path": "apps/connect-puzzle/originals/icon.png",
+    "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/connect-puzzle/originals/icon.png"
+  },
+  "screenRecordingUrls": [],
+  "promotionalVideoUrls": [],
+  "primaryColor": null,
+  "secondaryColor": null,
+  "brandColors": [],
+  "keywords": [
+    "Connect Puzzle - Line Game",
+    "Puzzle",
+    "Color-matching puzzles",
+    "Hints",
+    "Themes",
+    "Offline play"
+  ],
+  "hashtags": [
+    "#connectpuzzle",
+    "#AndroidApps"
+  ],
+  "marketingRestrictions": [
+    "Use only confirmed features. Do not present mockups, sample balances or quotes as actual user results.",
+    "Never promise income, guaranteed rewards or withdrawals. Never invent rewards.",
+    "Do not imply official affiliation. For children, use age-appropriate content and protect privacy."
+  ],
+  "verifiedClaims": [],
+  "marketingEligible": true,
+  "playVerification": {
+    "available": true,
+    "verifiedAt": "2026-12-25T10:35:32.122Z",
+    "packageName": "com.connect.puzzle.game",
+    "url": "https://play.google.com/store/apps/details?id=com.connect.puzzle.game",
+    "region": "IN"
+  },
+  "callToAction": "View on Google Play",
+  "downloadUrl": "https://nitesh-kumar-portfolio.web.app/downloads/connect-puzzle.zip"
+}

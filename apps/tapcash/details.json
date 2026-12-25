@@ -1,0 +1,186 @@
+{
+  "slug": "tapcash",
+  "name": "TapCash – Earn Rewards",
+  "description": "A casual tapping game with a daily wheel and loyalty rewards.",
+  "shortDescription": "A casual tapping game with a daily wheel and loyalty rewards.",
+  "category": "Entertainment",
+  "features": [
+    "Coin tapping",
+    "Daily wheel",
+    "Streak milestones"
+  ],
+  "plannedFeatures": [],
+  "packageName": "com.tapcash.rewards",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.tapcash.rewards",
+  "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-0",
+  "screenshotUrls": [
+    "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-1",
+    "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-3",
+    "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-5",
+    "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-8"
+  ],
+  "publicationStatus": "Published",
+  "id": "tapcash",
+  "developerName": "Nitesh Kumar",
+  "fullDescription": "A casual tapping game with a daily wheel and loyalty rewards.",
+  "mainPurpose": "A casual tapping game with a daily wheel and loyalty rewards.",
+  "benefits": [],
+  "targetAudience": [],
+  "supportedLanguages": [],
+  "supportedPlatforms": [
+    "Android"
+  ],
+  "websiteUrl": null,
+  "privacyPolicyUrl": null,
+  "version": null,
+  "releaseDate": null,
+  "lastUpdated": null,
+  "portfolioUpdatedAt": "2026-12-11T10:52:02.388Z",
+  "releaseNotes": [],
+  "whatsNew": null,
+  "transparentLogoUrl": null,
+  "featureGraphicUrl": null,
+  "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/icon.png",
+  "screenshots": [
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-1",
+      "path": "apps/tapcash/screenshots/01.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/screenshots/01.png",
+      "sha256": "134c60309932620402b6e80426f3b01b9f5f02433e65a3b5628da5d88337eede",
+      "format": "png",
+      "width": 166,
+      "height": 296,
+      "size": 87450,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/UbtcLZ255PBMWESb6ynsJNPyy0UB2hBxVgbSuWXsKJAgh-SHk0maCk_ONEVnlOmmoBiwAtBX5aU8WLTte_ip168=s0",
+        "sha256": "542b43d4176f7814d0ecadd9bd6af1b58839839b05c05ae7cc980e204115215d",
+        "format": "png",
+        "width": 941,
+        "height": 1672,
+        "size": 1836524,
+        "path": "apps/tapcash/originals/screenshots/01.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/originals/screenshots/01.png"
+      },
+      "screenName": "Daily quests",
+      "featureDemonstrated": "Daily quests",
+      "displayOrder": 1
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-3",
+      "path": "apps/tapcash/screenshots/02.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/screenshots/02.png",
+      "sha256": "af2d3218093632aafd3942a702721234ab8d2e6aea83712eaf0fe5b3d8737c03",
+      "format": "png",
+      "width": 166,
+      "height": 296,
+      "size": 84161,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/TAjVo-tweB5P9481rwBtQ9Yfl7K8CPNH8aHUspPf-ohkkICCo3xDTSs32StmNGI5Bh43UC3Kbu6iArHA1v80Tm8=s0",
+        "sha256": "05b53a854faf43d1199243db11a3900137830e511ea47d8a6c91bc68c0174de9",
+        "format": "png",
+        "width": 941,
+        "height": 1672,
+        "size": 1778481,
+        "path": "apps/tapcash/originals/screenshots/02.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/originals/screenshots/02.png"
+      },
+      "screenName": "Lucky spin",
+      "featureDemonstrated": "Lucky spin",
+      "displayOrder": 2
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-5",
+      "path": "apps/tapcash/screenshots/03.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/screenshots/03.png",
+      "sha256": "ca3e6eb394a7601ccc10d24871169a68833a006cb1be51ed7e10a4d2f0831120",
+      "format": "png",
+      "width": 166,
+      "height": 296,
+      "size": 81775,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/iUc8nKyYBPmKI1X-KTkJMlWn6HisX7x_HNWnx-AflgODFZsyakNGT6y3ASxLapUc3oOFHC9qN-4XUo41O9H4STU=s0",
+        "sha256": "475a49b1fdbf4deae36a353efb30ef5029306a958a5d73f65b6bccea06bc667d",
+        "format": "png",
+        "width": 941,
+        "height": 1672,
+        "size": 1759279,
+        "path": "apps/tapcash/originals/screenshots/03.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/originals/screenshots/03.png"
+      },
+      "screenName": "Daily streaks",
+      "featureDemonstrated": "Daily streaks",
+      "displayOrder": 3
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-tapcash-tapcash-8",
+      "path": "apps/tapcash/screenshots/04.png",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/screenshots/04.png",
+      "sha256": "134c60309932620402b6e80426f3b01b9f5f02433e65a3b5628da5d88337eede",
+      "format": "png",
+      "width": 166,
+      "height": 296,
+      "size": 87450,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/UbtcLZ255PBMWESb6ynsJNPyy0UB2hBxVgbSuWXsKJAgh-SHk0maCk_ONEVnlOmmoBiwAtBX5aU8WLTte_ip168=s0",
+        "sha256": "542b43d4176f7814d0ecadd9bd6af1b58839839b05c05ae7cc980e204115215d",
+        "format": "png",
+        "width": 941,
+        "height": 1672,
+        "size": 1836524,
+        "path": "apps/tapcash/originals/screenshots/04.png",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/originals/screenshots/04.png"
+      },
+      "screenName": "Daily quests",
+      "featureDemonstrated": "Daily quests",
+      "displayOrder": 4
+    }
+  ],
+  "screenRecordings": [],
+  "promotionalVideos": [],
+  "originalIcon": {
+    "url": "https://play-lh.googleusercontent.com/fHPC5TLctVrqt64DRERtuXzp3LX3_1_pNKvIj5qlIiRrqus4VZoyCrtsnReqXE-wCFtZ7iL-qS4gCee6hJ-9Xpc=s0",
+    "sha256": "0b1e9d78fb63afe2bd63a1285fa58c7608294754849d061701ceb3a26c74f233",
+    "format": "png",
+    "width": 512,
+    "height": 512,
+    "size": 357542,
+    "path": "apps/tapcash/originals/icon.png",
+    "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/tapcash/originals/icon.png"
+  },
+  "screenRecordingUrls": [],
+  "promotionalVideoUrls": [],
+  "primaryColor": null,
+  "secondaryColor": null,
+  "brandColors": [],
+  "keywords": [
+    "TapCash – Earn Rewards",
+    "Entertainment",
+    "Coin tapping",
+    "Daily wheel",
+    "Streak milestones"
+  ],
+  "hashtags": [
+    "#tapcash",
+    "#AndroidApps"
+  ],
+  "marketingRestrictions": [
+    "Use only confirmed features. Do not present mockups, sample balances or quotes as actual user results.",
+    "Never promise income, guaranteed rewards or withdrawals. Never invent rewards.",
+    "Do not imply official affiliation. For children, use age-appropriate content and protect privacy."
+  ],
+  "verifiedClaims": [],
+  "marketingEligible": true,
+  "playVerification": {
+    "available": true,
+    "verifiedAt": "2026-12-25T10:35:31.111Z",
+    "packageName": "com.tapcash.rewards",
+    "url": "https://play.google.com/store/apps/details?id=com.tapcash.rewards",
+    "region": "IN"
+  },
+  "callToAction": "View on Google Play",
+  "downloadUrl": "https://nitesh-kumar-portfolio.web.app/downloads/tapcash.zip"
+}

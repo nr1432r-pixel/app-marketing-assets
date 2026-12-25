@@ -1,0 +1,161 @@
+{
+  "slug": "spincash-pro",
+  "name": "SpinCash Pro – Watch & Earn",
+  "description": "An Android rewards app with video tasks, daily check-ins and a community chat.",
+  "shortDescription": "An Android rewards app with video tasks, daily check-ins and a community chat.",
+  "category": "Entertainment",
+  "features": [
+    "Video tasks",
+    "Daily check-ins",
+    "Community chat"
+  ],
+  "plannedFeatures": [],
+  "packageName": "com.spincash.pro",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.spincash.pro",
+  "iconUrl": "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-0",
+  "screenshotUrls": [
+    "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-1",
+    "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-6",
+    "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-8"
+  ],
+  "publicationStatus": "Published",
+  "id": "spincash-pro",
+  "developerName": "Nitesh Kumar",
+  "fullDescription": "An Android rewards app with video tasks, daily check-ins and a community chat.",
+  "mainPurpose": "An Android rewards app with video tasks, daily check-ins and a community chat.",
+  "benefits": [],
+  "targetAudience": [],
+  "supportedLanguages": [],
+  "supportedPlatforms": [
+    "Android"
+  ],
+  "websiteUrl": null,
+  "privacyPolicyUrl": null,
+  "version": null,
+  "releaseDate": null,
+  "lastUpdated": null,
+  "portfolioUpdatedAt": "2026-12-11T10:51:05.848Z",
+  "releaseNotes": [],
+  "whatsNew": null,
+  "transparentLogoUrl": null,
+  "featureGraphicUrl": null,
+  "iconBackupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash-pro/icon.png",
+  "screenshots": [
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-1",
+      "path": "apps/spincash-pro/screenshots/01.jpg",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash-pro/screenshots/01.jpg",
+      "sha256": "4f33eab0f6c6f722712c6b22eb72c1787bf730923a73a9d323429d0d6a409a19",
+      "format": "jpg",
+      "width": 166,
+      "height": 296,
+      "size": 25464,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/GGNK8uhFEkmZ4K0sLoKcje8thk8kX1s8t6y9S4xiZsRsG1xMAXLbFUBZ08Q_6HU7QRcorhMlRnnILFad274TUQ=s0",
+        "sha256": "c1e98924f6b490f62b69cc18f05f77cbd25b9095855e402d1d22da2c733b4c27",
+        "format": "jpg",
+        "width": 720,
+        "height": 1280,
+        "size": 96596,
+        "path": "apps/spincash-pro/originals/screenshots/01.jpg",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash-pro/originals/screenshots/01.jpg"
+      },
+      "screenName": "Home dashboard",
+      "featureDemonstrated": "Home dashboard",
+      "displayOrder": 1
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-6",
+      "path": "apps/spincash-pro/screenshots/02.jpg",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash-pro/screenshots/02.jpg",
+      "sha256": "c987eb9e017bd67608a79f64b924840b5df43c275305860c871b3b1a6b29d8fc",
+      "format": "jpg",
+      "width": 166,
+      "height": 296,
+      "size": 28778,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/ar-OF-ULUfzKPnelEWt1kX5MV8tHvd4DCxgQCJhIv3cDm3h1aik0AdCoSTRRW4nBFw1D9mdWAFHHTAzw0p3YOm0=s0",
+        "sha256": "3a3eefb789a08c106343cc134eee5eb78f173f926939561503ef33d8275058fd",
+        "format": "jpg",
+        "width": 720,
+        "height": 1280,
+        "size": 101027,
+        "path": "apps/spincash-pro/originals/screenshots/02.jpg",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash-pro/originals/screenshots/02.jpg"
+      },
+      "screenName": "Lucky spin",
+      "featureDemonstrated": "Lucky spin",
+      "displayOrder": 2
+    },
+    {
+      "kind": "screenshot",
+      "url": "https://nitesh-kumar-portfolio.web.app/media/source-spincash-pro-spincash-pro-8",
+      "path": "apps/spincash-pro/screenshots/03.jpg",
+      "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash-pro/screenshots/03.jpg",
+      "sha256": "7385908e45b67698443aee87cc6894fb6329e26ffa470c124d3e6a64b949e559",
+      "format": "jpg",
+      "width": 166,
+      "height": 296,
+      "size": 28152,
+      "original": {
+        "url": "https://play-lh.googleusercontent.com/jovuNWGSYB97Q3MuhZa6Y4G7nTwxH7ndi_N6kjmVrjhtq2EUwxWob03SOb2mq00B_6z4X_9VKlspBkBXQsmbjg=s0",
+        "sha256": "0da5a315071ec11c4395be117809e80ef1147e0986c81bfbca6dcef6fdb7038c",
+        "format": "jpg",
+        "width": 720,
+        "height": 1280,
+        "size": 117527,
+        "path": "apps/spincash-pro/originals/screenshots/03.jpg",
+        "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash-pro/originals/screenshots/03.jpg"
+      },
+      "screenName": "Video tasks",
+      "featureDemonstrated": "Video tasks",
+      "displayOrder": 3
+    }
+  ],
+  "screenRecordings": [],
+  "promotionalVideos": [],
+  "originalIcon": {
+    "url": "https://play-lh.googleusercontent.com/4jLYgkL5b8P4753XWGoo2ZcG4QWkBVb6g4ky2s4shPt3R8gqOGaE-hQy5scrT9nYmXNzZxhu5dOdl5RnZJtl=s0",
+    "sha256": "8d515868dec3ede6071b83808cc5cd596bda0c8597fd9c7660ded6646aed27ed",
+    "format": "png",
+    "width": 512,
+    "height": 512,
+    "size": 493727,
+    "path": "apps/spincash-pro/originals/icon.png",
+    "backupUrl": "https://raw.githubusercontent.com/nr1432r-pixel/app-marketing-assets/main/apps/spincash-pro/originals/icon.png"
+  },
+  "screenRecordingUrls": [],
+  "promotionalVideoUrls": [],
+  "primaryColor": null,
+  "secondaryColor": null,
+  "brandColors": [],
+  "keywords": [
+    "SpinCash Pro – Watch & Earn",
+    "Entertainment",
+    "Video tasks",
+    "Daily check-ins",
+    "Community chat"
+  ],
+  "hashtags": [
+    "#spincashpro",
+    "#AndroidApps"
+  ],
+  "marketingRestrictions": [
+    "Use only confirmed features. Do not present mockups, sample balances or quotes as actual user results.",
+    "Never promise income, guaranteed rewards or withdrawals. Never invent rewards.",
+    "Do not imply official affiliation. For children, use age-appropriate content and protect privacy."
+  ],
+  "verifiedClaims": [],
+  "marketingEligible": true,
+  "playVerification": {
+    "available": true,
+    "verifiedAt": "2026-12-25T10:35:29.507Z",
+    "packageName": "com.spincash.pro",
+    "url": "https://play.google.com/store/apps/details?id=com.spincash.pro",
+    "region": "IN"
+  },
+  "callToAction": "View on Google Play",
+  "downloadUrl": "https://nitesh-kumar-portfolio.web.app/downloads/spincash-pro.zip"
+}
