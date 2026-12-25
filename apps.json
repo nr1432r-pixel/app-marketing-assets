@@ -255,5 +255,35 @@
       "https://nitesh-kumar-portfolio.web.app/images/apps/vibecall/friends.webp"
     ],
     "publicationStatus": "Closed Testing"
+  },
+  {
+    "slug": "sharedrop",
+    "name": "ShareDrop",
+    "description": "ShareDrop lets you send photos, videos, audio and documents together in one link. Choose your files, follow the upload progress and send the link or show a QR code. Recipients can preview individual files or download the whole album. You can set an expiry time or revoke access from My Transfers.",
+    "shortDescription": "Share files by link or QR code without signing in.",
+    "category": "Tools",
+    "features": [
+      "Share by link or QR code",
+      "Upload multiple files",
+      "Preview shared albums",
+      "Track upload progress for each file",
+      "Customize QR code colors",
+      "Set link expiry and revoke access"
+    ],
+    "plannedFeatures": [],
+    "packageName": "com.sharedrop.app",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.sharedrop.app",
+    "iconUrl": "https://nitesh-kumar-portfolio.web.app/images/apps/sharedrop/icon.png",
+    "screenshotUrls": [
+      "https://nitesh-kumar-portfolio.web.app/images/apps/sharedrop/home.png",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/sharedrop/file-picker.png",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/sharedrop/upload-progress.png",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/sharedrop/share-qr.png",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/sharedrop/shared-album.png",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/sharedrop/transfers.png",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/sharedrop/sharing-guide.png",
+      "https://nitesh-kumar-portfolio.web.app/images/apps/sharedrop/quick-share.png"
+    ],
+    "publicationStatus": "Closed Testing"
   }
 ]
