@@ -37,7 +37,7 @@
   "privacyPolicyUrl": "https://sites.google.com/view/connect-puzzle-policy/home",
   "version": null,
   "releaseDate": null,
-  "lastUpdated": "2026-06-20",
+  "lastUpdated": "2026-06-19",
   "portfolioUpdatedAt": "2026-12-11T10:52:33.130Z",
   "releaseNotes": [
     "What's New in this Update:\n- Big Performance Boost: The app is now much faster and smoother than before.\n- New Daily Rewards: Log in every day to claim exciting bonuses!\n- Enhanced UI: Improved game graphics and better puzzle-solving experience.\n- Progress Sync: Better cloud saving to ensure you never lose your game\ndata.\n- Bug Fixes: We've fixed minor issues for a more stable gameplay."
@@ -209,7 +209,7 @@
     "available": true,
     "url": "https://play.google.com/store/apps/details?id=com.connect.puzzle.game",
     "packageName": "com.connect.puzzle.game",
-    "verifiedAt": "2026-12-25T10:48:33.329Z",
+    "verifiedAt": "2026-12-26T17:41:17.703Z",
     "region": "IN"
   },
   "callToAction": "View on Google Play",
